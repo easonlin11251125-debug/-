@@ -1,0 +1,6 @@
+{
+  "name": "計算機",
+  "description": "簡約精緻的計算機應用程式，支援即時運算、科學計算函數與本機計算紀錄。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
